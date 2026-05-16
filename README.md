@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ProjectFlow Mini
 
-## Getting Started
+Claude Code を使用して開発した、要件整理・MVP設計支援ツールです。
 
-First, run the development server:
+## 概要
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+クライアント要望や開発アイデアを整理し、
+MVP / v1.0 / v2.0 に分類しながら構造化できます。
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 使用技術
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Next.js
+- TypeScript
+- Tailwind CSS
+- localStorage
+- Claude Code
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 主な機能
 
-## Learn More
+- プロジェクト情報入力
+- 要望・機能追加
+- MVP / v1.0 / v2.0 分類
+- ツリー表示
+- localStorage保存
 
-To learn more about Next.js, take a look at the following resources:
+## Claude Codeで行ったこと
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- requirements.md 作成
+- /init による CLAUDE.md 作成
+- Plan Mode による設計
+- コンポーネント設計
+- localStorage設計
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 公開URL
 
-## Deploy on Vercel
+https://projectflow-mini-claude-code.vercel.app/
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## GitHub
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+https://github.com/chiyo-labs/projectflow-mini-claude-code
